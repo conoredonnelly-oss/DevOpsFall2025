@@ -1,0 +1,22 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       None
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       None
+
+** User actions
+     Create
+       [dbo].[RequestTickets] (Table)
+       [dbo].[RequestTicketStatus] (Table)
+       [dbo].[RequestTicketTypes] (Table)
+       [dbo].[Users] (Table)
+       Default Constraint: unnamed constraint on [dbo].[RequestTickets] (Default Constraint)
+       Foreign Key: unnamed constraint on [dbo].[RequestTickets] (Foreign Key)
+       Foreign Key: unnamed constraint on [dbo].[RequestTickets] (Foreign Key)
+       Foreign Key: unnamed constraint on [dbo].[RequestTickets] (Foreign Key)
+
+** Supporting actions

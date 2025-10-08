@@ -1,0 +1,6 @@
+C:\source\Fall2024\TeamProject\ServiceRequests\bin\Release\ServiceRequestsDB.dacpac
+C:\source\Fall2024\TeamProject\ServiceRequests\bin\Release\ServiceRequests.dll
+C:\source\Fall2024\TeamProject\ServiceRequests\bin\Release\ServiceRequests.pdb
+C:\source\Fall2024\TeamProject\ServiceRequests\obj\Release\ServiceRequestsDB.sqlproj.AssemblyReference.cache
+C:\source\Fall2024\TeamProject\ServiceRequests\obj\Release\ServiceRequests.dll
+C:\source\Fall2024\TeamProject\ServiceRequests\obj\Release\ServiceRequests.pdb

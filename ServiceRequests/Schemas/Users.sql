@@ -1,0 +1,6 @@
+﻿CREATE TABLE [dbo].[Users]
+(
+    [UserID] INT PRIMARY KEY IDENTITY,
+    [UserName] NVARCHAR(100) NOT NULL,
+    [UserEmail] NVARCHAR(100) NOT NULL
+);
