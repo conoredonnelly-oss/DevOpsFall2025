@@ -1,0 +1,41 @@
+﻿cat > .gitignore <<'EOF'
+# .NET / Visual Studio
+bin/
+obj/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.csproj.user
+*.vs/
+.vscode/
+*.DS_Store
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+bld/
+[Tt]est[Rr]esult*/
+
+# Database project artifacts
+*.dbmdl
+*.jfm
+*.dacpac
+*.sqlproj.FileListAbsolute.txt
+
+# Rider / VS Code
+.idea/
+*.code-workspace
+
+# Static web assets (generated)
+wwwroot/
+ServiceRequestsApp/bin/
+ServiceRequestsApp/obj/
+EOF
