@@ -1,32 +1,25 @@
 {
   "format": 1,
   "restore": {
-    "C:\\source\\Fall2024\\TeamProject\\ServiceRequestsApp\\ServiceRequestsApp.csproj": {}
+    "/Users/conordonnelly/Downloads/DevOpsFall2025/ServiceRequestsApp/ServiceRequestsApp.csproj": {}
   },
   "projects": {
-    "C:\\source\\Fall2024\\TeamProject\\ServiceRequestsApp\\ServiceRequestsApp.csproj": {
+    "/Users/conordonnelly/Downloads/DevOpsFall2025/ServiceRequestsApp/ServiceRequestsApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\source\\Fall2024\\TeamProject\\ServiceRequestsApp\\ServiceRequestsApp.csproj",
+        "projectUniqueName": "/Users/conordonnelly/Downloads/DevOpsFall2025/ServiceRequestsApp/ServiceRequestsApp.csproj",
         "projectName": "ServiceRequestsApp",
-        "projectPath": "C:\\source\\Fall2024\\TeamProject\\ServiceRequestsApp\\ServiceRequestsApp.csproj",
-        "packagesPath": "C:\\Users\\jcveg\\.nuget\\packages\\",
-        "outputPath": "C:\\source\\Fall2024\\TeamProject\\ServiceRequestsApp\\obj\\",
+        "projectPath": "/Users/conordonnelly/Downloads/DevOpsFall2025/ServiceRequestsApp/ServiceRequestsApp.csproj",
+        "packagesPath": "/Users/conordonnelly/.nuget/packages/",
+        "outputPath": "/Users/conordonnelly/Downloads/DevOpsFall2025/ServiceRequestsApp/obj/",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\jcveg\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "/Users/conordonnelly/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -44,8 +37,7 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        },
-        "SdkAnalysisLevel": "9.0.300"
+        }
       },
       "frameworks": {
         "net8.0": {
@@ -55,9 +47,9 @@
               "target": "Package",
               "version": "[8.0.8, )"
             },
-            "Microsoft.EntityFrameworkCore.SqlServer": {
+            "Pomelo.EntityFrameworkCore.MySql": {
               "target": "Package",
-              "version": "[8.0.8, )"
+              "version": "[8.0.2, )"
             }
           },
           "imports": [
@@ -79,7 +71,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.416/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

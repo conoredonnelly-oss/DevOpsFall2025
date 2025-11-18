@@ -1,5 +1,5 @@
 ﻿using Microsoft.EntityFrameworkCore;
-using Microsoft.EntityFrameworkCore.SqlServer;
+using Pomelo.EntityFrameworkCore.MySql.Infrastructure;  // <-- add this
 using ServiceRequestsApp.Data;
 
 namespace ServiceRequestsApp
@@ -17,9 +17,11 @@ namespace ServiceRequestsApp
         {
             services.AddControllersWithViews();
 
-            // Register the ServiceRequestsContext service
+            // Register the ServiceRequestsContext service with MySQL
+            var connectionString = Configuration.GetConnectionString("DefaultConnection");
+
             services.AddDbContext<ServiceRequestsContext>(options =>
-                options.UseSqlServer(Configuration.GetConnectionString("DefaultConnection")));
+                options.UseMySql(connectionString, ServerVersion.AutoDetect(connectionString)));
         }
 
         public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
@@ -33,6 +35,7 @@ namespace ServiceRequestsApp
                 app.UseExceptionHandler("/Home/Error");
                 app.UseHsts();
             }
+
             app.UseHttpsRedirection();
             app.UseStaticFiles();
 
